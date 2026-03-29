@@ -1,0 +1,9 @@
+{
+  "model": "FCN",
+  "test_accuracy": 0.49810001254081726,
+  "test_loss": 1.4067771434783936,
+  "params": 1741962,
+  "training_time_sec": 180.63430261611938,
+  "epochs_ran": 20,
+  "best_val_accuracy": 0.5
+}

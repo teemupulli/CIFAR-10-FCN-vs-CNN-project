@@ -1,0 +1,9 @@
+{
+  "model": "CNN",
+  "test_accuracy": 0.8197000026702881,
+  "test_loss": 0.5468282103538513,
+  "params": 305706,
+  "training_time_sec": 1115.5441501140594,
+  "epochs_ran": 25,
+  "best_val_accuracy": 0.8303999900817871
+}
